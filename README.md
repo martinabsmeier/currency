@@ -1,5 +1,5 @@
 # Currency App
-An application that displays daily updated exchange rates on mobile phones.
+An application that displays daily updated exchange rates.
 
 ## Features
 - Displays exchange rates for various currencies.
